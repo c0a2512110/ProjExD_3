@@ -89,6 +89,7 @@ class Bird:
             self.dire = tuple(sum_mv)
         screen.blit(self.img, self.rct)
 
+
 # 練習1:Beamクラスを作成
 class Beam:
     """

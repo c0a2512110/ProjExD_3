@@ -172,6 +172,8 @@ def main():
                 if beam.rct.colliderect(bomb.rct):
                     beam = None
                     bomb = None
+                    # 練習3:爆弾を撃ち落としたらこうかとんが喜ぶ画像に切り替える
+                    bird.change_img(6, screen)
                     pg.display.update()
 
         key_lst = pg.key.get_pressed()

@@ -51,7 +51,7 @@ class Bird:
 
     def __init__(self, xy: tuple[int, int]):
         """
-        こうかとん画像Surfaceを生成する
+        こうかとん画像Surfaceを生成する\n
         引数 xy：こうかとん画像の初期位置座標タプル
         """
         self.img = __class__.imgs[(+5, 0)]
@@ -138,7 +138,7 @@ class Bomb:
 
     def update(self, screen: pg.Surface):
         """
-        爆弾を速度ベクトルself.vx, self.vyに基づき移動させる
+        爆弾を速度ベクトルself.vx, self.vyに基づき移動させる\n
         引数 screen：画面Surface
         """
         yoko, tate = check_bound(self.rct)
@@ -169,7 +169,7 @@ class Score:
 
     def update(self, screen: pg.Surface):
         """
-        スコアを表示する
+        スコアを表示する\n
         引数 screen：画面Surface
         """
         self.img = self.fonto.render(f"Score:{self.score}", 0, self.color)
